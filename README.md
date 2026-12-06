@@ -9,4 +9,4 @@ This repository contains all **10 Lab Practicals** and **4 Value Added Projects*
 
 ## Contents
 * **10 Lab Practicals:** Arduino & Tinkercad circuit simulations and code 
-* **4 Value Added Projects:** 
+* **4 Value Added Projects** 
