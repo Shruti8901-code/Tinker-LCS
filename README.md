@@ -8,5 +8,5 @@ This repository contains all **10 Lab Practicals** and **4 Value Added Projects*
 * **Section / Batch:** `A / 2026-30`
 
 ## Contents
-* **10 Lab Practicals:** Arduino & Tinkercad circuit simulations and code (`Practicals/`)
-* **4 Value Added Projects:** (`Value-Added-Projects/`)
+* **10 Lab Practicals:** Arduino & Tinkercad circuit simulations and code 
+* **4 Value Added Projects:** 
