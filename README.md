@@ -4,8 +4,8 @@ This repository contains all **10 Lab Practicals** and **4 Value Added Projects*
 
 ## Student Details
 * **Name:** Shruti Khungar
-* **PRN:** `26070521034]`
-* **Section / Batch:** `[A / 2026-30]`
+* **PRN:** `26070521034`
+* **Section / Batch:** `A / 2026-30`
 
 ## Contents
 * **10 Lab Practicals:** Arduino & Tinkercad circuit simulations and code (`Practicals/`)
